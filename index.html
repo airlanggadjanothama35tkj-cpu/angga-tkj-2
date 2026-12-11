@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Siswa X TKJ 2 | AIRLANGGA RASTRA DJANOTHAMA - SMK Telkom Malang</title>
+    <!-- Google Fonts: Space Grotesk & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Ambient Glows & Interactive Canvas -->
+    <canvas id="particles-canvas"></canvas>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Mouse Spotlight -->
+    <div class="mouse-spotlight" id="mouseSpotlight"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-name">Airlangga</span>
+                <span class="logo-accent">.moklet</span>
+                <span class="logo-bracket">/&gt;</span>
+                <span class="online-indicator" title="Status: Siswa X TKJ 2 SMK Telkom Malang"></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Beranda</a>
+                <a href="#about" class="nav-link"><i class="fa-solid fa-id-card-clip"></i> Profil & Hobi</a>
+                <a href="#skills" class="nav-link"><i class="fa-solid fa-network-wired"></i> Keahlian TKJ</a>
+                <a href="#projects" class="nav-link"><i class="fa-solid fa-server"></i> Praktikum Lab</a>
+                <a href="#experience" class="nav-link"><i class="fa-solid fa-school"></i> Riwayat Moklet</a>
+                <a href="#contact" class="nav-link"><i class="fa-solid fa-paper-plane"></i> Kontak</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-neon-sm">
+                    <span>Hubungi Siswa</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </a>
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">SMK TELKOM MALANG • KELAS X TKJ 2</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Halo, Saya <br>
+                        <span class="neon-text-gradient">AIRLANGGA RASTRA DJANOTHAMA</span>
+                    </h1>
+
+                    <div class="hero-subtitle-wrapper">
+                        <span class="hero-role-prefix">&gt; </span>
+                        <span class="hero-role-typed" id="typedText"></span>
+                        <span class="type-cursor">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        Siswa kelas <strong>X TKJ 2</strong> di <strong>SMK Telkom Malang (Moklet)</strong> yang antusias mendalami dunia <strong>Teknik Komputer dan Jaringan (TKJ)</strong>, simulasi topologi jaringan LAN/WLAN, konfigurasi router MikroTik & Cisco, perakitan perangkat keras PC, serta pembuatan antarmuka web modern bercahaya neon.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="#projects" class="btn btn-neon-primary">
+                            <span class="btn-text">Eksplorasi Praktikum Lab</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <div class="btn-glow-layer"></div>
+                        </a>
+                        <a href="#about" class="btn btn-neon-secondary">
+                            <i class="fa-regular fa-user"></i>
+                            <span>Profil & Hobi Siswa</span>
+                        </a>
+                    </div>
+
+                    <!-- Hero Stats -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="10">0</div>
+                            <span class="stat-plus"> TKJ 2</span>
+                            <div class="stat-label">Kelas di SMK Telkom Malang</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="15">0</div>
+                            <span class="stat-plus">+</span>
+                            <div class="stat-label">Praktikum Lab Moklet</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="100">0</div>
+                            <span class="stat-plus">%</span>
+                            <div class="stat-label">Semangat Belajar TKJ</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual / Avatar Hologram -->
+                <div class="hero-visual">
+                    <div class="cyber-avatar-card">
+                        <div class="cyber-card-glow"></div>
+                        <div class="cyber-card-border"></div>
+                        <div class="cyber-card-inner">
+                            <div class="avatar-wrapper">
+                                <div class="avatar-cyber-grid"></div>
+                                <div class="avatar-glow-ring"></div>
+                                <div class="avatar-graphic avatar-photo-frame">
+                                    <img src="profile.jpg" alt="AIRLANGGA RASTRA DJANOTHAMA" class="avatar-real-photo">
+                                    <div class="avatar-photo-overlay"></div>
+                                </div>
+                            </div>
+
+                            <div class="avatar-info-panel">
+                                <div class="panel-header">
+                                    <span class="sys-code">SMK TELKOM MALANG</span>
+                                    <span class="sys-level">X TKJ 2 • MOKLET</span>
+                                </div>
+                                <div class="panel-tags">
+                                    <span class="cyber-tag"><i class="fa-solid fa-school"></i> Moklet Malang</span>
+                                    <span class="cyber-tag"><i class="fa-solid fa-diagram-project"></i> Jaringan LAN</span>
+                                    <span class="cyber-tag"><i class="fa-solid fa-server"></i> MikroTik</span>
+                                    <span class="cyber-tag"><i class="fa-brands fa-linux"></i> Linux OS</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badges -->
+                        <div class="floating-badge badge-top-right">
+                            <i class="fa-solid fa-person-running"></i>
+                            <div>
+                                <span class="fb-title">Hobi Lari & Membaca</span>
+                                <span class="fb-sub">Kebugaran Fisik & Wawasan</span>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-bottom-left">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <div>
+                                <span class="fb-title">Gamer Antusias</span>
+                                <span class="fb-sub">Taktik, Refleks & Kerja Tim</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-badge-wrapper">
+                    <span class="section-badge"><i class="fa-solid fa-id-card"></i> Profil Siswa Moklet</span>
+                </div>
+                <h2 class="section-title">Dedikasi Belajar di <span class="neon-purple-text">SMK Telkom Malang</span> & <span class="neon-blue-text">Gaya Hidup Positif</span></h2>
+                <p class="section-subtitle">
+                    Mengenal lebih dekat identitas siswa kelas X TKJ 2 SMK Telkom Malang, antusiasme dalam bidang teknologi jaringan komputer, serta keseimbangan hobi sehari-hari.
+                </p>
+
+                <div class="about-grid">
+                    <div class="about-card main-about">
+                        <div class="about-card-glow"></div>
+
+                        <div class="about-card-split">
+                            <div class="about-photo-col">
+                                <div class="about-photo-wrapper">
+                                    <img src="profile.jpg" alt="AIRLANGGA RASTRA DJANOTHAMA di Bromo, Malang" class="about-photo-img">
+                                    <div class="photo-corner corner-tl"></div>
+                                    <div class="photo-corner corner-tr"></div>
+                                    <div class="photo-corner corner-bl"></div>
+                                    <div class="photo-corner corner-br"></div>
+                                    <div class="about-photo-tag">
+                                        <i class="fa-solid fa-mountain-sun"></i>
+                                        <span>Bromo • Malang</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="about-text-col">
+                                <div class="card-chip">
+                                    <i class="fa-solid fa-terminal"></i>
+                                    <span>MOKLET_STUDENT_BIO.CONF</span>
+                                </div>
+                                <h3 class="about-heading">Halo! Saya AIRLANGGA RASTRA DJANOTHAMA, siswa kelas X TKJ 2 di SMK Telkom Malang.</h3>
+                                <p class="about-text">
+                                    Saya bangga menjadi bagian dari keluarga besar <strong>SMK Telkom Malang (Moklet)</strong> pada kompetensi keahlian <strong>Teknik Komputer dan Jaringan (TKJ)</strong>. Di sekolah, saya aktif mempelajari arsitektur jaringan komputer, pengkabelan serat optik & UTP, simulasi topologi jaringan pada Cisco Packet Tracer, konfigurasi router MikroTik, serta instalasi server sistem operasi Linux.
+                                </p>
+                                <p class="about-text">
+                                    Untuk menjaga keseimbangan antara aktivitas belajar teknologi yang intensif, saya menerapkan gaya hidup sehat dengan rutin <strong>berolahraga lari</strong> untuk kebugaran fisik, gemar <strong>membaca</strong> untuk memperluas wawasan intelektual, serta menikmati <strong>bermain game</strong> untuk mengasah refleks dan strategi kerja tim.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="about-quick-specs">
+                            <div class="spec-box">
+                                <span class="spec-label"><i class="fa-solid fa-user-tag"></i> Nama Lengkap</span>
+                                <span class="spec-value">AIRLANGGA RASTRA DJANOTHAMA</span>
+                            </div>
+                            <div class="spec-box">
+                                <span class="spec-label"><i class="fa-solid fa-school"></i> Asal Sekolah</span>
+                                <span class="spec-value text-neon-blue">SMK TELKOM MALANG (Moklet)</span>
+                            </div>
+                            <div class="spec-box">
+                                <span class="spec-label"><i class="fa-solid fa-graduation-cap"></i> Kelas</span>
+                                <span class="spec-value">X TKJ 2 (Sepuluh TKJ 2)</span>
+                            </div>
+                            <div class="spec-box">
+                                <span class="spec-label"><i class="fa-solid fa-network-wired"></i> Kompetensi Keahlian</span>
+                                <span class="spec-value">Teknik Komputer dan Jaringan (TKJ)</span>
+                            </div>
+                            <div class="spec-box">
+                                <span class="spec-label"><i class="fa-solid fa-map-location-dot"></i> Kota</span>
+                                <span class="spec-value">Kota Malang, Jawa Timur</span>
+                            </div>
+                            <div class="spec-box">
+                                <span class="spec-label"><i class="fa-solid fa-heart"></i> Hobi & Minat</span>
+                                <span class="spec-value">Lari 🏃 • Membaca 📚 • Game 🎮</span>
+                            </div>
+                        </div>
+
+                        <div class="about-actions">
+                            <a href="#contact" class="btn btn-neon-primary btn-sm">
+                                <span>Unduh Portofolio Siswa</span>
+                                <i class="fa-solid fa-download"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Hobbies Column -->
+                    <div class="about-features-col">
+                        <div class="feature-card">
+                            <div class="feature-icon neon-blue-icon">
+                                <i class="fa-solid fa-person-running"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Hobi: Berolahraga Lari 🏃</h4>
+                                <p>Rutin lari pagi & jogging di sekitar Malang untuk melatih daya tahan kardiovaskular, stamina tubuh, serta menumbuhkan kedisiplinan diri sebagai siswa Moklet.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon neon-purple-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Hobi: Membaca Buku & Artikel 📚</h4>
+                                <p>Menikmati membaca buku pengetahuan teknologi telekomunikasi, tutorial jaringan komputer, sains, dan buku motivasi untuk senantiasa memperluas wawasan.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon neon-cyan-icon">
+                                <i class="fa-solid fa-gamepad"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Hobi: Bermain Game 🎮</h4>
+                                <p>Bermain game taktis dan kompetitif untuk mengasah ketepatan analisis, pengambilan keputusan cepat di bawah tekanan, dan komunikasi tim yang kompak.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section (Materi Khusus TKJ di SMK Telkom Malang) -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-badge-wrapper">
+                    <span class="section-badge"><i class="fa-solid fa-microchip"></i> Keahlian Siswa Moklet</span>
+                </div>
+                <h2 class="section-title">Kompetensi <span class="neon-text-gradient">TKJ SMK Telkom Malang</span></h2>
+                <p class="section-subtitle">
+                    Keahlian praktikum perangkat keras, konfigurasi perangkat jaringan, sistem operasi server, dan eksplorasi koding yang dipelajari di kelas X TKJ 2.
+                </p>
+
+                <div class="skills-categories-grid">
+                    <!-- Networking / Jaringan Komputer -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <div class="category-icon neon-blue-glow">
+                                <i class="fa-solid fa-network-wired"></i>
+                            </div>
+                            <div>
+                                <h3 class="category-title">Jaringan Komputer (LAN/WLAN)</h3>
+                                <p class="category-subtitle">Topologi & Pengkabelan</p>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-diagram-project text-cyan"></i> Cisco Packet Tracer (Simulasi Topologi)</span>
+                                    <span class="skill-pct">88%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-blue" style="width: 88%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-ethernet text-blue"></i> Pengkabelan UTP & Crimping RJ45</span>
+                                    <span class="skill-pct">92%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-purple" style="width: 92%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-server text-purple"></i> Konfigurasi Dasar Router MikroTik</span>
+                                    <span class="skill-pct">82%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-blue" style="width: 82%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-calculator text-yellow"></i> Subnetting IP Address (IPv4)</span>
+                                    <span class="skill-pct">85%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-purple" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hardware & Sistem Operasi -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <div class="category-icon neon-purple-glow">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
+                            </div>
+                            <div>
+                                <h3 class="category-title">Hardware & Server OS</h3>
+                                <p class="category-subtitle">Perakitan & Sistem Operasi</p>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-desktop text-green"></i> Perakitan PC & Troubleshooting</span>
+                                    <span class="skill-pct">90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-purple" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-linux text-yellow"></i> Linux Server (Debian / Ubuntu)</span>
+                                    <span class="skill-pct">80%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-blue" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-windows text-blue"></i> Instalasi OS Windows & VirtualBox</span>
+                                    <span class="skill-pct">94%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-purple" style="width: 94%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-globe text-cyan"></i> Instalasi Web Server (Apache/XAMPP)</span>
+                                    <span class="skill-pct">84%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-blue" style="width: 84%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dasar Web & Tools Pendukung -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <div class="category-icon neon-cyan-glow">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div>
+                                <h3 class="category-title">Dasar Web & Tools TKJ</h3>
+                                <p class="category-subtitle">Koding Sederhana & Alat Lab</p>
+                            </div>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-html5 text-cyan"></i> HTML5 & CSS3 Neon</span>
+                                    <span class="skill-pct">88%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-blue" style="width: 88%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-js text-yellow"></i> JavaScript Dasar & DOM</span>
+                                    <span class="skill-pct">78%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-purple" style="width: 78%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-magnifying-glass text-magenta"></i> Wireshark (Analisis Paket)</span>
+                                    <span class="skill-pct">75%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-blue" style="width: 75%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-git-alt text-yellow"></i> Git & GitHub Pelajar</span>
+                                    <span class="skill-pct">76%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill fill-purple" style="width: 76%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Tech Pills -->
+                <div class="tech-pills-shelf">
+                    <span class="pill-title">Peralatan Lab & Istilah Moklet:</span>
+                    <div class="pills-container">
+                        <span class="tech-pill">Kabel UTP Cat 6</span>
+                        <span class="tech-pill">Tang Crimping RJ45</span>
+                        <span class="tech-pill">LAN Tester</span>
+                        <span class="tech-pill">RouterBoard MikroTik</span>
+                        <span class="tech-pill">Switch & Hub</span>
+                        <span class="tech-pill">Access Point Wi-Fi</span>
+                        <span class="tech-pill">VirtualBox VM</span>
+                        <span class="tech-pill">Winbox</span>
+                        <span class="tech-pill">Perintah Linux Terminal</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Praktikum & Tugas TKJ di SMK Telkom Malang) -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-badge-wrapper">
+                    <span class="section-badge"><i class="fa-solid fa-laptop-file"></i> Tugas & Praktikum Lab</span>
+                </div>
+                <h2 class="section-title">Portofolio <span class="neon-text-gradient">Praktikum Lab X TKJ 2</span></h2>
+                <p class="section-subtitle">
+                    Kumpulan hasil simulasi jaringan, konfigurasi perangkat, perakitan perangkat keras, dan proyek web yang dikerjakan oleh Airlangga di SMK Telkom Malang.
+                </p>
+
+                <!-- Project Filters -->
+                <div class="projects-filter-bar">
+                    <button class="filter-btn active" data-filter="all">Semua Praktikum</button>
+                    <button class="filter-btn" data-filter="network">Jaringan (LAN/WLAN)</button>
+                    <button class="filter-btn" data-filter="hardware">Hardware & Server</button>
+                    <button class="filter-btn" data-filter="web">Web & Edukasi</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="network">
+                        <div class="project-card-glow"></div>
+                        <div class="project-banner project-thumb-1">
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="overlay-btn view-details-btn" data-id="1">
+                                        <i class="fa-solid fa-eye"></i> Detail
+                                    </button>
+                                    <a href="#" class="overlay-btn external-link" target="_blank">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-badge">Praktikum Lab</div>
+                            <div class="thumb-illustration thumb-cyber">
+                                <i class="fa-solid fa-diagram-project"></i>
+                                <span>SIMULASI TOPOLOGI MOKLET</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="ptag">Cisco Packet Tracer</span>
+                                <span class="ptag">LAN & VLAN</span>
+                                <span class="ptag">Subnetting</span>
+                            </div>
+                            <h3 class="project-title">Simulasi Topologi Jaringan Lab SMK Telkom Malang</h3>
+                            <p class="project-summary">
+                                Perancangan skema jaringan komputer antarlab komputer sekolah dengan switch, router, server DHCP, dan pembagian segmentasi IP subnetting.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> Kelas X TKJ 2 (2026)</span>
+                                <button class="btn-text-link view-details-btn" data-id="1">
+                                    Lihat Selengkapnya <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-category="network">
+                        <div class="project-card-glow"></div>
+                        <div class="project-banner project-thumb-2">
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="overlay-btn view-details-btn" data-id="2">
+                                        <i class="fa-solid fa-eye"></i> Detail
+                                    </button>
+                                    <a href="#" class="overlay-btn external-link" target="_blank">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-badge purple">MikroTik Router</div>
+                            <div class="thumb-illustration thumb-ai">
+                                <i class="fa-solid fa-wifi"></i>
+                                <span>HOTSPOT & BANDWIDTH</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="ptag">MikroTik Winbox</span>
+                                <span class="ptag">Hotspot Gateway</span>
+                                <span class="ptag">Queue Bandwidth</span>
+                            </div>
+                            <h3 class="project-title">Konfigurasi Hotspot & Manajemen Bandwidth Siswa</h3>
+                            <p class="project-summary">
+                                Setting router MikroTik untuk hotspot login Wi-Fi siswa dengan pembatasan kuota dan pembagian bandwidth merata di lingkungan sekolah.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> Kelas X TKJ 2 (2026)</span>
+                                <button class="btn-text-link view-details-btn" data-id="2">
+                                    Lihat Selengkapnya <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-category="hardware">
+                        <div class="project-card-glow"></div>
+                        <div class="project-banner project-thumb-3">
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="overlay-btn view-details-btn" data-id="3">
+                                        <i class="fa-solid fa-eye"></i> Detail
+                                    </button>
+                                    <a href="#" class="overlay-btn external-link" target="_blank">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="thumb-illustration thumb-crypto">
+                                <i class="fa-solid fa-computer"></i>
+                                <span>PERAKITAN PC LAB</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="ptag">Hardware PC</span>
+                                <span class="ptag">BIOS Setup</span>
+                                <span class="ptag">Troubleshooting</span>
+                            </div>
+                            <h3 class="project-title">Panduan Perakitan Komputer & Diagnostik Hardware</h3>
+                            <p class="project-summary">
+                                Proyek praktikum perakitan CPU di lab: instalasi prosesor, thermal paste, RAM, PSU, kabel motherboard, serta penanganan masalah bunyi beep kode error.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> Kelas X TKJ 2 (2026)</span>
+                                <button class="btn-text-link view-details-btn" data-id="3">
+                                    Lihat Selengkapnya <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card" data-category="hardware">
+                        <div class="project-card-glow"></div>
+                        <div class="project-banner project-thumb-4">
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="overlay-btn view-details-btn" data-id="4">
+                                        <i class="fa-solid fa-eye"></i> Detail
+                                    </button>
+                                    <a href="#" class="overlay-btn external-link" target="_blank">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="thumb-illustration thumb-ui">
+                                <i class="fa-brands fa-ubuntu"></i>
+                                <span>LINUX SERVER UBUNTU</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="ptag">Linux Ubuntu</span>
+                                <span class="ptag">Apache2</span>
+                                <span class="ptag">SSH & FTP</span>
+                            </div>
+                            <h3 class="project-title">Instalasi & Konfigurasi Linux Web Server Lokal</h3>
+                            <p class="project-summary">
+                                Pembangunan server lokal berbasis Ubuntu Server menggunakan VirtualBox, konfigurasi IP Static, instalasi Apache, dan remote server via SSH.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> Kelas X TKJ 2 (2026)</span>
+                                <button class="btn-text-link view-details-btn" data-id="4">
+                                    Lihat Selengkapnya <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-card-glow"></div>
+                        <div class="project-banner project-thumb-5">
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="overlay-btn view-details-btn" data-id="5">
+                                        <i class="fa-solid fa-eye"></i> Detail
+                                    </button>
+                                    <a href="#" class="overlay-btn external-link" target="_blank">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="thumb-illustration thumb-saas">
+                                <i class="fa-solid fa-brain"></i>
+                                <span>KUIS ISTILAH TKJ</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="ptag">JavaScript DOM</span>
+                                <span class="ptag">HTML5 / CSS</span>
+                                <span class="ptag">Edukasi TKJ</span>
+                            </div>
+                            <h3 class="project-title">Aplikasi Web Kuis Interaktif Istilah Jaringan</h3>
+                            <p class="project-summary">
+                                Kuis interaktif berbasis web untuk latihan mengingat istilah jaringan komputer, port protocol (HTTP, DNS, DHCP, SSH), dan subnetting IP.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> Kelas X TKJ 2 (2026)</span>
+                                <button class="btn-text-link view-details-btn" data-id="5">
+                                    Lihat Selengkapnya <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-card-glow"></div>
+                        <div class="project-banner project-thumb-6">
+                            <div class="project-overlay">
+                                <div class="overlay-actions">
+                                    <button class="overlay-btn view-details-btn" data-id="6">
+                                        <i class="fa-solid fa-eye"></i> Detail
+                                    </button>
+                                    <a href="#" class="overlay-btn external-link" target="_blank">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="thumb-illustration thumb-music">
+                                <i class="fa-solid fa-globe"></i>
+                                <span>PORTAL KELAS X TKJ 2</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="ptag">HTML5</span>
+                                <span class="ptag">Neon CSS</span>
+                                <span class="ptag">Responsive</span>
+                            </div>
+                            <h3 class="project-title">Website Profil & Jadwal Piket Kelas X TKJ 2 Moklet</h3>
+                            <p class="project-summary">
+                                Portal informasi kelas X TKJ 2 SMK Telkom Malang berisi struktur organisasi kelas, jadwal pelajaran produktif TKJ, jadwal piket harian, dan dokumentasi kebersamaan.
+                            </p>
+                            <div class="project-footer">
+                                <span class="project-date"><i class="fa-regular fa-calendar"></i> Kelas X TKJ 2 (2026)</span>
+                                <button class="btn-text-link view-details-btn" data-id="6">
+                                    Lihat Selengkapnya <i class="fa-solid fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience / Timeline Section -->
+        <section class="section experience-section" id="experience">
+            <div class="container">
+                <div class="section-badge-wrapper">
+                    <span class="section-badge"><i class="fa-solid fa-school"></i> Riwayat di Moklet</span>
+                </div>
+                <h2 class="section-title">Perjalanan Belajar di <span class="neon-purple-text">SMK Telkom Malang</span></h2>
+                <p class="section-subtitle">
+                    Langkah demi langkah pengembangan diri Airlangga di kelas X TKJ 2, praktikum laboratorium sekolah, dan hobi yang mendukung proses belajar.
+                </p>
+
+                <div class="timeline-container">
+                    <div class="timeline-center-line"></div>
+
+                    <!-- Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i class="fa-solid fa-network-wired"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-badge">2026 (Sekarang)</span>
+                            <h3 class="timeline-role">Siswa Aktif Kelas X TKJ 2</h3>
+                            <h4 class="timeline-company">SMK Telkom Malang (Moklet) • Jurusan TKJ</h4>
+                            <p class="timeline-desc">
+                                Menjalani pembelajaran produktif di laboratorium jaringan SMK Telkom Malang: simulasi Cisco Packet Tracer, konfigurasi router MikroTik, pengkabelan LAN, dan server Linux.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>SMK Telkom Malang</span>
+                                <span>Kelas X TKJ 2</span>
+                                <span>Lab Jaringan Moklet</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"><i class="fa-solid fa-person-running"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-badge purple">2026</span>
+                            <h3 class="timeline-role">Pengembangan Hobi & Kebugaran Jasmani</h3>
+                            <h4 class="timeline-company">Olahraga Lari • Membaca • Game Strategi</h4>
+                            <p class="timeline-desc">
+                                Menyeimbangkan aktivitas akademis di SMK Telkom Malang dengan rutin lari pagi di area Malang untuk kebugaran, membaca buku teknologi informasi, serta melatih daya pikir melalui game kompetitif.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Lari di Malang</span>
+                                <span>Buku Sains & IT</span>
+                                <span>Game Analisis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i class="fa-solid fa-award"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-badge">2026</span>
+                            <h3 class="timeline-role">Diterima di SMK Telkom Malang (Moklet)</h3>
+                            <h4 class="timeline-company">Tahun Masuk 2026 • Kompetensi Keahlian TKJ</h4>
+                            <p class="timeline-desc">
+                                Resmi diterima di SMK Telkom Malang pada tahun 2026 pada jurusan pilihan utama Teknik Komputer dan Jaringan (TKJ), mengikuti Masa Pengenalan Lingkungan Sekolah (MPLS), dan memulai tradisi berprestasi Moklet.
+                            </p>
+                            <div class="timeline-tags">
+                                <span>Angkatan 2026</span>
+                                <span>Siswa Moklet</span>
+                                <span>Jurusan TKJ</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-badge-wrapper">
+                    <span class="section-badge"><i class="fa-solid fa-envelope-open-text"></i> Komunikasi & Sapaan</span>
+                </div>
+                <h2 class="section-title">Mari Terhubung dengan <span class="neon-text-gradient">Airlangga (X TKJ 2 Moklet)</span></h2>
+                <p class="section-subtitle">
+                    Ingin berdiskusi seputar materi TKJ di SMK Telkom Malang, kerja kelompok, berbagi tips olahraga lari, rekomendasi buku, atau main game bareng? Silakan hubungi saya!
+                </p>
+
+                <div class="contact-wrapper">
+                    <!-- Contact Info Cards -->
+                    <div class="contact-info-panel">
+                        <h3 class="panel-heading">Kontak Siswa</h3>
+                        <p class="panel-sub">
+                            Terbuka untuk diskusi positif, tugas kelompok sesama siswa SMK Telkom Malang, tanya jawab seputar materi jaringan komputer, dan pertemanan.
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="contact-method-card">
+                                <div class="method-icon neon-blue-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="method-detail">
+                                    <span class="label">Alamat Email</span>
+                                    <a href="mailto:airlangga.djanothama@neondev.id" class="value">airlangga.djanothama@neondev.id</a>
+                                </div>
+                                <button class="copy-btn" id="copyEmailBtn" title="Salin Email">
+                                    <i class="fa-regular fa-copy"></i>
+                                </button>
+                            </div>
+
+                            <div class="contact-method-card">
+                                <div class="method-icon neon-purple-icon">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </div>
+                                <div class="method-detail">
+                                    <span class="label">WhatsApp Siswa</span>
+                                    <a href="https://wa.me/6281234567890" target="_blank" class="value">+62 812-3456-7890</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method-card">
+                                <div class="method-icon neon-cyan-icon">
+                                    <i class="fa-solid fa-school"></i>
+                                </div>
+                                <div class="method-detail">
+                                    <span class="label">Sekolah & Domisili</span>
+                                    <span class="value">SMK Telkom Malang (Moklet), Sawojajar, Kota Malang</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="socials-container">
+                            <span class="socials-title">Sosial Media & Repository Portofolio:</span>
+                            <div class="social-icons">
+                                <a href="https://github.com" target="_blank" class="social-btn github" aria-label="GitHub">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://instagram.com" target="_blank" class="social-btn instagram" aria-label="Instagram">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                                <a href="https://discord.com" target="_blank" class="social-btn discord" aria-label="Discord Gamer">
+                                    <i class="fa-brands fa-discord"></i>
+                                </a>
+                                <a href="https://strava.com" target="_blank" class="social-btn strava" aria-label="Hobi Lari">
+                                    <i class="fa-solid fa-person-running"></i>
+                                </a>
+                                <a href="https://twitter.com" target="_blank" class="social-btn twitter" aria-label="Twitter / X">
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel">
+                        <form id="contactForm" class="neon-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nameInput"><i class="fa-solid fa-user"></i> Nama Pengirim</label>
+                                    <input type="text" id="nameInput" placeholder="Masukkan nama Anda..." required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="emailInput"><i class="fa-solid fa-at"></i> Email Anda</label>
+                                    <input type="email" id="emailInput" placeholder="email@domain.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subjectInput"><i class="fa-solid fa-tag"></i> Topik Pesan</label>
+                                <select id="subjectInput" required>
+                                    <option value="" disabled selected>Pilih Topik Pesan</option>
+                                    <option value="diskusi-tkj">Diskusi Materi TKJ & Jaringan di Moklet</option>
+                                    <option value="tugas-kelompok">Tugas Kelompok & Kolaborasi Belajar</option>
+                                    <option value="hobi-lari">Seputar Hobi Lari / Olahraga di Malang</option>
+                                    <option value="rekomendasi-buku">Rekomendasi Buku Bacaan & Game</option>
+                                    <option value="sapaan">Sekadar Menyapa Teman</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="messageInput"><i class="fa-solid fa-message"></i> Isi Pesan</label>
+                                <textarea id="messageInput" rows="5" placeholder="Tuliskan pesan Anda untuk Airlangga di sini..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-neon-submit" id="submitBtn">
+                                <span class="submit-text">Kirim Pesan ke Airlangga</span>
+                                <i class="fa-solid fa-paper-plane submit-icon"></i>
+                                <div class="btn-spinner" id="formSpinner"></div>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-name">Airlangga</span>
+                    <span class="logo-accent">.moklet</span>
+                </a>
+                <p class="footer-desc">
+                    Portofolio resmi AIRLANGGA RASTRA DJANOTHAMA • Siswa Kelas X TKJ 2 SMK Telkom Malang (Moklet). Didesain dengan tema cyberpunk ungu campur biru neon elektrik.
+                </p>
+            </div>
+
+            <div class="footer-center">
+                <p>&copy; <span id="currentYear"></span> AIRLANGGA RASTRA DJANOTHAMA • SMK Telkom Malang.</p>
+                <p class="made-with">Hobi: Berolahraga Lari 🏃 • Membaca 📚 • Bermain Game 🎮</p>
+            </div>
+
+            <div class="footer-right">
+                <a href="#home" class="back-to-top" id="backToTopBtn" aria-label="Kembali ke atas">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div class="modal-backdrop" id="projectModal">
+        <div class="modal-box">
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Tutup Modal">&times;</button>
+            <div class="modal-banner" id="modalBanner">
+                <div class="modal-icon-holder" id="modalIcon"></div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-meta">
+                    <span class="modal-category" id="modalCategory">Kategori Praktikum</span>
+                    <span class="modal-date" id="modalDate">Tingkat Kelas</span>
+                </div>
+                <h3 class="modal-title" id="modalTitle">Judul Praktikum</h3>
+                <div class="modal-tags" id="modalTags"></div>
+                <p class="modal-desc" id="modalDesc">Deskripsi lengkap mengenai praktikum di SMK Telkom Malang ini.</p>
+                
+                <div class="modal-specs">
+                    <h4>Capaian Praktikum & Keterampilan:</h4>
+                    <ul id="modalFeatures"></ul>
+                </div>
+
+                <div class="modal-footer-actions">
+                    <a href="#" class="btn btn-neon-primary btn-sm" id="modalDemoLink" target="_blank">
+                        <span>Buka Dokumentasi Praktikum</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href="#" class="btn btn-neon-secondary btn-sm" id="modalGithubLink" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                        <span>Lihat Konfigurasi / Kode</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Popup -->
+    <div class="toast-notification" id="toast">
+        <div class="toast-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <div class="toast-content">
+            <span class="toast-title" id="toastTitle">Berhasil!</span>
+            <span class="toast-message" id="toastMessage">Pesan Anda telah terkirim.</span>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
